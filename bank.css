@@ -1,0 +1,175 @@
+body{
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  font-family: roboto,arial;
+  height: 1000px;
+}
+.nav-bar {
+  background-color:rgb(254, 95, 37);
+  color: white;
+  flex: 1;
+  
+}
+
+.company-name {
+  font-family: roboto,arial;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 15px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+
+}
+.navbar-info {
+  display: grid;
+  grid-template-rows: 35px 35px 35px 35px 35px;
+}
+.one {
+ margin-left: 30px;
+ font-family: roboto,arial;
+  font-weight: 500;
+}
+.main-body {
+  background-color: rgb(250, 250, 250);
+  
+  flex: 3;
+  display: grid;
+  grid-template-rows: 60px 1fr;
+}
+
+.content {
+
+}
+.top-navbar {
+  background-color: white;
+  box-shadow: 0px 0px 2px rgb(85, 76, 76);
+  display: flex;
+  flex-direction: row;
+
+}
+.empty-space {
+  flex: 1;
+
+}
+.used-space {
+  width: 300px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: right;
+
+
+}
+.greeting {
+  flex: 1;
+  margin-right: 15px;
+}
+.profile-picture {
+  margin-right: 15px;
+}
+profile-picture-image{
+ 
+}
+.hello-samuel {
+  font-family: roboto, arial;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.transaction-page {
+  margin-top: 30px;
+}
+.Dashboard {
+  background-color: white;
+  padding-left: 30px;
+  padding-top: 30px;
+  padding-bottom: 25px;
+  box-shadow: 0px 0px 3px rgb(210, 205, 205);
+  border-radius: 3px;
+}
+.balance{
+  color: grey;
+  font-size: 14px;
+}
+.account-number {
+  color: grey;
+  font-size: 14px;
+}
+
+
+.value {
+  font-weight: bold;
+  font-size: 30px;
+  padding: 15px 0px 15px 0px ;
+}
+
+.button-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 15px;
+}
+.send {
+
+}
+.fund-wallet {
+
+}
+button{
+  width: 100%;
+  height: 30px;
+  background-color: orange;
+  border: none;
+  border-radius: 5px;
+  margin: 10px 5px 10px 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.recent-transactions {
+  margin-left: 5px;
+}
+.transaction-divs {
+
+}
+.transaction-div-one {
+  box-shadow: 0px 0px 2px grey;
+  border-radius: 5px;
+  padding-right: 5px;
+  margin-top: 15px;
+}
+
+.transfer-to-john {
+  
+  display: flex;
+  flex-direction: row;
+  padding: 5px;
+  margin-left: 15px;
+}
+.date {
+  
+  display: flex;
+  flex-direction: row;
+  padding: 5px;
+  margin-left: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
